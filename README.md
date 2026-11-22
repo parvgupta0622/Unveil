@@ -40,6 +40,7 @@ Built for the TechZephyr 4.0 *Sketch2Shape AI* problem statement.
 
 ## 1. Quick start (Google Colab)
 
+[![Open in Google Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/parvgupta0622/Unveil/blob/main/notebooks/Unveil_Colab.ipynb)
 1. Open `notebooks/Unveil_Colab.ipynb` in Colab (File → Upload notebook, or open it from GitHub).
 2. **Runtime → Change runtime type → T4 GPU.**
 3. Run the cells in order:
